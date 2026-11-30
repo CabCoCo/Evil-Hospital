@@ -33,9 +33,22 @@ A Java-based graphical adventure game set in an abandoned hospital, featuring ex
 
 The project is organized into several Java classes, each responsible for a specific aspect of the game, including game logic, player management, rooms, items and command parsing.
 
-## How to Run
+## How to Run the Game
 
-The project can be compiled and executed using Java.
+This project was developed using BlueJ.
+
+To run the game using BlueJ:
+
+1. Download version_git.jar.
+2. Open BlueJ.
+3. Open the project by selecting the version_git.jar.
+4. Locate the `Game` class in the class diagram.
+5. Right-click on the `Game` class.
+6. Select `new Game()` to create a new instance.
+
+The game will then start and its graphical interface will appear.
+
+**Note:** The game must be started by creating an instance of the `Game` class directly from BlueJ.
 
 ## Author
 
