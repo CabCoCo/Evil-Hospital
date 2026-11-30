@@ -1,0 +1,74 @@
+eat
+items
+go South
+look
+eat
+look PlanteVerte
+take PlanteVerte
+eat PlanteVerte
+go Up
+look Radio
+look PlanteVerte
+look
+take Radio
+go East
+look
+go South
+go North
+go Down
+go North
+look Munitions
+take Munitions
+go South
+items
+drop Munitions
+look
+go Up
+go West
+go West
+go South
+look Photo
+go North
+go West
+go East
+go North
+go South
+go East
+go North
+go East
+look Clé
+go West
+go North
+go East
+go West
+go North
+go South
+go West
+look Piles
+back
+back
+back
+back
+back
+back
+back
+back
+back
+back
+back
+back
+back
+back
+back
+back
+back
+back
+back
+back
+back
+back
+back
+back
+back
+back
+quit

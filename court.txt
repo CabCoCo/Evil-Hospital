@@ -1,0 +1,14 @@
+go Up
+look Radio
+take Radio
+items
+drop Radio
+take PlanteVerte
+eat PlanteVerte
+go East
+go South
+look
+back
+back
+eat
+quit
