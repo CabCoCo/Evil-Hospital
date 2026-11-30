@@ -39,7 +39,7 @@ This project was developed using BlueJ.
 
 To run the game using BlueJ:
 
-1. Download version_git.jar.
+1. Download version_git.jar. https://github.com/CabCoCo/Evil-Hospital/blob/main/version_git.jar
 2. Open BlueJ.
 3. Open the project by selecting the version_git.jar.
 4. Locate the `Game` class in the class diagram.
